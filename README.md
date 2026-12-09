@@ -1,5 +1,16 @@
-# Цифровой кабинет частной практики
+# Webpraxis – кабинет частной практики
 
-Стабильные выпуски кабинета доступны на [странице последнего релиза](https://github.com/kobprog/souldebug-releases/releases/latest). В состав v0.1.7 входят `cabinet.json` с версией, ревизией приложения, digest образа и условиями перехода и `cabinet.json.sig` с подписью манифеста.
+[Сайт проекта](https://webpraxis.ru) · [Последний стабильный релиз](https://github.com/kobprog/souldebug-releases/releases/latest).
 
-В [v0.1.7](https://github.com/kobprog/souldebug-releases/releases/tag/v0.1.7) добавлен встроенный узор переписки «Психология». SHA-256 опубликованного `cabinet.json` — `cbfb4cc54d1f93978ff8e423d165a072c8e1e9d06090f6bb1b75edcaef1fe5a3`.
+## Стабильный выпуск v0.1.14
+
+9 декабря 2026 года опубликован [v0.1.14](https://github.com/kobprog/souldebug-releases/releases/tag/v0.1.14). Ревизия приложения `e6c79d15342a61889f2638b0c5cba576e7a78b42`, digest проверенного образа `sha256:64e67044c6319840c997aaef026f9381730009b9d16c1db80e3198b6c6de5bb3`.
+
+В каждом выпуске `cabinet.json` содержит версию, ревизию приложения, digest образа и условия перехода. `cabinet.json.sig` содержит подпись исходных байтов манифеста. SHA-256 файлов v0.1.14:
+
+- `cabinet.json`: `61d27fc153c47fb3a3755906aa8a70f818f0d9a6467e0a2b5d59a44adcb22c80`
+- `cabinet.json.sig`: `f99fd35afbe245b5ebab07ea73b7e23d897fc19d2c910aa4d9b630176cbd8563`
+
+## История
+
+В [v0.1.7](https://github.com/kobprog/souldebug-releases/releases/tag/v0.1.7) добавлен встроенный узор переписки «Психология». SHA-256 опубликованного `cabinet.json` – `cbfb4cc54d1f93978ff8e423d165a072c8e1e9d06090f6bb1b75edcaef1fe5a3`.
