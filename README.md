@@ -2,7 +2,14 @@
 
 [Сайт проекта](https://webpraxis.ru) · [Последний стабильный релиз](https://github.com/kobprog/souldebug-releases/releases/latest).
 
-## Стабильный выпуск v0.1.14
+## Стабильный выпуск v0.1.15
+
+10 декабря проверен [релиз v0.1.15](https://github.com/kobprog/souldebug-releases/releases/tag/v0.1.15), опубликованный как latest. Ревизия `b7fc55836a73019b16b87ac85ac1b29723ee4a3c`, digest образа `sha256:fd8c6941feda78bc31efff43dca63c1b11387f306a0f5f3cb04e4f0eb0a407d4`. Оба файла загружены.
+
+- SHA-256 `cabinet.json` — `50a1f278e701fb3aab8589c7a3cb31881c22a7c362c4dbe3e767a511d556b910`.
+- SHA-256 `cabinet.json.sig` — `f89029eca0340d8a8431525cf00172bd1e047096bd6965debd646225ac6a1c99`.
+
+## Предыдущий стабильный выпуск v0.1.14
 
 9 декабря 2026 года опубликован [v0.1.14](https://github.com/kobprog/souldebug-releases/releases/tag/v0.1.14). Ревизия приложения `e6c79d15342a61889f2638b0c5cba576e7a78b42`, digest проверенного образа `sha256:64e67044c6319840c997aaef026f9381730009b9d16c1db80e3198b6c6de5bb3`.
 
