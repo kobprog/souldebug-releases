@@ -2,7 +2,16 @@
 
 [Сайт проекта](https://webpraxis.ru) · [Последний стабильный релиз](https://github.com/kobprog/webpraxis-releases/releases/latest).
 
-## Стабильный выпуск v0.1.15
+## Стабильный выпуск v0.1.16
+
+11 декабря 2026 года GitHub вернул [v0.1.16](https://github.com/kobprog/webpraxis-releases/releases/tag/v0.1.16) как latest. Ревизия приложения `46220bd839c5e22c80bdb0955f3a2018b07ca8b5`, digest образа `sha256:271e6db6b0f4571be7da84daffcec6f5651543f731e4f950a5a6257d0f932538`. Оба вложения скачаны, подпись манифеста проверена ключом издателя.
+
+| Вложение | SHA-256 |
+| --- | --- |
+| cabinet.json | `f82af8d98fa5d1e127c567941287771d06d9f0fef411bdddf1b2fa5719155f14` |
+| cabinet.json.sig | `f1e1321c273a99df4d7c55068826b3e0bd0e99d2b8a37ffc7bbb956603f3aaba` |
+
+## Предыдущий стабильный выпуск v0.1.15
 
 10 декабря проверен [релиз v0.1.15](https://github.com/kobprog/webpraxis-releases/releases/tag/v0.1.15), опубликованный как latest. Ревизия `b7fc55836a73019b16b87ac85ac1b29723ee4a3c`, digest образа `sha256:fd8c6941feda78bc31efff43dca63c1b11387f306a0f5f3cb04e4f0eb0a407d4`. Оба файла загружены.
 
